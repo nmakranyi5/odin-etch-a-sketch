@@ -13,8 +13,17 @@ function drawSketchpad(size) {
         for (let j = 0; j < size; j++) {
             const cell = document.createElement('div');
             cell.classList.add('cell');
+            cell.style.opacity = 0;
             cell.addEventListener('mouseenter', () => {
-                cell.style.backgroundColor = '#ccc';
+                const r = Math.floor(Math.random() * 256);
+                const g = Math.floor(Math.random() * 256);
+                const b = Math.floor(Math.random() * 256);
+                const color = `rgba(${r}, ${g}, ${b}, ${cell.style.opacity})`;
+                cell.style.backgroundColor = color;
+                let opacity = parseFloat(cell.style.opacity);
+                if(opacity < 1) {
+                    cell.style.opacity = opacity + 0.1;
+                }
             });
             row.appendChild(cell);
         }

@@ -15,8 +15,8 @@ body {
     justify-content: center;
     align-items: center;
     background-color: rgb(255, 255, 255);
-    width: 960px;
-    height: 960px;
+    width: 700px;
+    height: 700px;
     border: 1px solid #000000;
 }
 
@@ -38,7 +38,6 @@ button {
     padding: 10px 20px;
     font-size: 16px;
     background-color: #f0f0f0;
-    border: 1px solid #ccc;
     cursor: pointer;
 }
 
